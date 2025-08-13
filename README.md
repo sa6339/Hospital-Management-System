@@ -51,4 +51,4 @@ The system includes the following tables:
 This project is licensed under the **MIT License** – free to use and modify.
 
 ## ✨ Author
-Developed by **Your Name**
+Developed by Sameer bihari 
